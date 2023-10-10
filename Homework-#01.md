@@ -1,4 +1,4 @@
-(1) 국가공간정보포털에서 울산광역시의 행정구역시군구_경계에 대한 shp파일을 qgis에 불러오고 좌표계를 설정한.
+(1) 국가공간정보포털에서 울산광역시의 행정구역시군구_경계에 대한 shp파일을 qgis에 불러오고 좌표계를 설정한다.
 <img width="860" alt="울산셰이프파일" src="https://github.com/parkchanho-251/parkchanho/assets/144329878/26332e0c-4c02-4ad4-a27a-c151e8a3e7f1">
 
 OpenStreetMap을 연다.
