@@ -20,4 +20,7 @@ OpenStreetMap을 연다.
 10개의 gcp를 설정한다.
 <img width="1280" alt="10gcp" src="https://github.com/parkchanho-251/parkchanho/assets/144329878/867f0f6d-0314-4c9f-99b5-6222be5db2b4">
 
-비교해보면 ~~
+노트북의 오류인건지 0퍼센트에서 로딩이 되지 않아 더이상 진행할 수가 없었습니다.
+<img width="893" alt="지오레퍼런스" src="https://github.com/parkchanho-251/parkchanho/assets/144329878/e779677b-d47f-4890-9592-f5522ce619c1">
+
+다음 실습 전까지는 원활한 진행이 될 수 있도록 문제를 해결하겠습니다.
